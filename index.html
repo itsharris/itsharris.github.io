@@ -331,7 +331,16 @@
         padding: clamp(1.25rem, 4vw, 2.5rem);
         border: 0;
         border-radius: 1rem;
-        background: var(--home-tint);
+        background:
+            repeating-linear-gradient(135deg, transparent 0 21px, #08766c09 21px 22px),
+            radial-gradient(ellipse at 8% 0%, #ffffff85, transparent 56%),
+            linear-gradient(125deg, #edfaf3 4%, #c9efdf 53%, #a5ddce);
+        outline: 1px solid #00736c40;
+        outline-offset: -1px;
+    }
+    [data-theme="dark"] .home-services {
+        background: linear-gradient(125deg, #142d26, #1c493e 58%, #205d50);
+        outline-color: #9be0c74d;
     }
     .home-services details { background: var(--home-paper); }
     .home-services details[open] summary {
