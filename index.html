@@ -167,27 +167,27 @@
     </script>
 <style>
 .home-page {
-    --home-ink: #111d36;
-    --home-muted: #46556b;
-    --home-paper: #fcfaf7;
-    --home-rule: #cbd2df;
-    --home-blue: #214dd1;
-    --home-action: #214dd1;
-    --home-tint: #e9effd;
+    --home-ink: #142e29;
+    --home-muted: #415d55;
+    --home-paper: #f8fbf9;
+    --home-rule: #cadbd4;
+    --home-accent: #00736c;
+    --home-action: #00736c;
+    --home-tint: #e3f4ec;
     background: var(--home-paper);
     color: var(--home-ink);
     font-family: system-ui, sans-serif;
 }
 [data-theme="dark"] .home-page {
-    --home-ink: #f0f3fa;
-    --home-muted: #b8c5d8;
-    --home-paper: #111929;
-    --home-rule: #42516a;
-    --home-blue: #a9c1ff;
-    --home-action: #345ce0;
-    --home-tint: #1f2e4c;
+    --home-ink: #edf8f2;
+    --home-muted: #b8d0c7;
+    --home-paper: #102520;
+    --home-rule: #3f6156;
+    --home-accent: #9be0c7;
+    --home-action: #08766c;
+    --home-tint: #1c3930;
 }
-.home-page :focus-visible { outline: 3px solid var(--home-blue); outline-offset: 4px; }
+.home-page :focus-visible { outline: 3px solid var(--home-accent); outline-offset: 4px; }
 .home-page .home-nav {
     position: relative;
     padding: 1.15rem 0;
@@ -196,8 +196,8 @@
     color: var(--home-ink);
 }
 .home-page .home-nav :is(.nav-link,.nav-link-mobile,button) { color: var(--home-ink); }
-.home-page .home-nav [aria-current], .home-page .home-nav a:hover { color: var(--home-blue); }
-.home-page .home-nav [aria-current="page"] { border-color: var(--home-blue); }
+.home-page .home-nav [aria-current], .home-page .home-nav a:hover { color: var(--home-accent); }
+.home-page .home-nav [aria-current="page"] { border-color: var(--home-accent); }
 .home-page #mobile-menu { background: var(--home-tint); }
 .home-page #mobile-menu-btn { right: .75rem; }
 .home-mobile-home { font-weight: 650; }
@@ -234,7 +234,7 @@
     text-decoration: none;
 }
 .home-button:hover, .home-page .cv-download:hover { filter: brightness(.9); }
-.home-link, .home-page .home-section .text-teal-600 { color: var(--home-blue); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
+.home-link, .home-page .home-section .text-teal-600 { color: var(--home-accent); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
 .home-credentials { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding: .9rem 0; border-block: 1px solid var(--home-rule); font-size: .91rem; font-weight: 650; }
 .home-section { padding: clamp(1.8rem, 4vw, 3rem) 0; border-bottom: 1px solid var(--home-rule); scroll-margin-top: 1rem; }
 .home-title { margin-bottom: 1rem; font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.04; letter-spacing: -.05em; font-weight: 760; }
@@ -243,7 +243,7 @@
 .home-page details { margin-bottom: .5rem; border: 1px solid var(--home-rule); border-radius: .45rem; }
 .home-page details summary { display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .75rem 1rem; cursor: pointer; font-weight: 700; list-style: none; }
 .home-page details summary::-webkit-details-marker { display: none; }
-.home-page details summary::after { content: '+'; color: var(--home-blue); font-size: 1.2rem; }
+.home-page details summary::after { content: '+'; color: var(--home-accent); font-size: 1.2rem; }
 .home-page details[open] summary { background: var(--home-tint); border-radius: .4rem .4rem 0 0; }
 .home-page details[open] summary::after { content: '−'; }
 .home-page details > div { padding: 1rem; }
@@ -255,20 +255,20 @@
 .home-work-row:nth-child(n+2) img { object-fit: contain; }
 .home-work-row h3 { font-size: clamp(1.2rem, 2.5vw, 1.65rem); font-weight: 740; line-height: 1.2; }
 .home-work-row p { margin-top: .3rem; color: var(--home-muted); }
-.home-work-row > span { color: var(--home-blue); font-size: 1.6rem; transition: transform .2s; }
+.home-work-row > span { color: var(--home-accent); font-size: 1.6rem; transition: transform .2s; }
 .home-work-row:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
 .home-work-row:hover > span { transform: translateX(4px); }
 .home-band, .home-page .newsletter { background: var(--home-tint); color: var(--home-ink); border-radius: .65rem; }
 .home-process { margin: 1.75rem 0 0; padding: 1.15rem; display: flex; align-items: center; gap: 1rem 1.6rem; flex-wrap: wrap; }
 .home-process h2 { font-size: 1.4rem; font-weight: 750; }
 .home-process ol { display: flex; flex-wrap: wrap; gap: .5rem 1rem; list-style: decimal inside; flex: 1; }
-.home-process li::marker { color: var(--home-blue); }
+.home-process li::marker { color: var(--home-accent); }
 .home-entry { padding: .75rem 0; border-bottom: 1px solid var(--home-rule); }
 .home-page .home-section .text-gray-600 { color: var(--home-muted); }
 .home-page .newsletter { margin-top: 1.75rem; padding: 1.5rem; }
 .home-page .newsletter :is(h2,h3,p) { color: var(--home-ink); }
 .home-page .home-background { margin-top: 1rem; }
-.home-metric { color: var(--home-blue); font-size: 1.5rem; font-weight: 750; }
+.home-metric { color: var(--home-accent); font-size: 1.5rem; font-weight: 750; }
 .home-page .faq-item, .home-page .faq-question { background: var(--home-paper); color: var(--home-ink); border-color: var(--home-rule); }
 .home-page .faq-answer { background: var(--home-paper); color: var(--home-muted); }
 .home-page #contact .flex { align-items: center; }
@@ -289,16 +289,16 @@
         margin-top: clamp(1rem, 3vw, 2rem);
         padding: clamp(1.5rem, 5vw, 4rem);
         border-radius: 1.25rem;
-        background: linear-gradient(125deg, #142759 5%, #2045a8 72%, #2e56c2);
+        background: linear-gradient(125deg, #123c32 5%, #09635a 72%, #00756c);
         color: #fff;
     }
     .home-hero img {
         border: 1px solid #ffffff59;
         border-radius: .9rem;
-        box-shadow: 0 16px 42px #10204555;
+        box-shadow: 0 16px 42px #102e2355;
     }
-    .home-hero .home-intro { color: #e1eaff; }
-    .home-hero .home-button { background: #e7f0ff; color: #172b63; }
+    .home-hero .home-intro { color: #e3f6ed; }
+    .home-hero .home-button { background: #e0f5ec; color: #173c32; }
     .home-hero .home-link { color: #fff; }
     .home-hero :focus-visible { outline-color: #fff; }
     .home-credentials {
@@ -314,7 +314,7 @@
         display: flex;
         align-items: center;
         padding: .85rem 1rem;
-        border-left: 3px solid var(--home-blue);
+        border-left: 3px solid var(--home-accent);
         border-radius: .4rem;
         background: var(--home-tint);
     }
@@ -344,7 +344,7 @@
         background: var(--home-tint);
         transition: box-shadow .2s ease, border-color .2s ease;
     }
-    .home-work-row:hover { border-color: var(--home-blue); box-shadow: 0 9px 26px #152d6222; }
+    .home-work-row:hover { border-color: var(--home-accent); box-shadow: 0 9px 26px #153e3022; }
     .home-work-row img {
         grid-column: 1 / -1;
         width: calc(100% + 2rem);
@@ -352,7 +352,7 @@
         height: clamp(8rem, 14vw, 11rem);
         margin-inline: -1rem;
         border-radius: 0;
-        background: #dbe6fa;
+        background: #d7eee4;
     }
     .home-work-row > span { line-height: 1; }
     .home-process { border: 1px solid var(--home-rule); }
@@ -364,6 +364,8 @@
     @media (prefers-reduced-motion: reduce) {
         .home-work-row { transition: none; }
     }
+
+    .home-work-row .home-forum-photo { object-fit: cover; object-position: center 47%; }
 </style>
 </head>
 <body class="home-page" id="top">
@@ -460,7 +462,7 @@
                     <div><h3>Inshira Technologies</h3><p>I lead Inshira’s work on industrial AI for operational efficiency and waste reduction.</p></div><span aria-hidden="true">→</span>
                 </a>
                 <a href="https://luma.com/f7nos6nj" class="home-work-row">
-                    <img src="https://images.lumacdn.com/event-social/id/db50b849-ea69-4751-8e3d-762c0937b094.png" alt="" width="640" height="240" loading="lazy">
+                    <img class="home-forum-photo" src="/cliform-chapter-2-group.webp" alt="Group photo at Climate Intelligence Forum Chapter 2" width="1000" height="750" loading="lazy">
                     <div><h3>Climate Intelligence Forum</h3><p>I convene conversations across climate technology, engineering and investment.</p></div><span aria-hidden="true">→</span>
                 </a>
             </div>
@@ -614,7 +616,7 @@
             <p class="text-lg mb-6">Open to collaboration in climate technology, sustainable innovation, and AI-driven solutions &mdash; consulting, partnerships, and advisory roles in decarbonisation ventures.</p>
             <div class="flex flex-wrap gap-3">
                 <a href="/contact" class="cv-download"><i class="fas fa-paper-plane" aria-hidden="true"></i> Discuss a project</a>
-                <a href="mailto:harris@inshira.co.uk" class="cv-download" style="background-color:#1a3c5e;"><i class="fas fa-envelope" aria-hidden="true"></i> harris@inshira.co.uk</a>
+                <a href="mailto:harris@inshira.co.uk" class="cv-download" style="background-color:#155a4c;"><i class="fas fa-envelope" aria-hidden="true"></i> harris@inshira.co.uk</a>
                 <a href="https://www.linkedin.com/in/dr-mohammad-harris" class="home-link">LinkedIn</a>
                 <a href="https://raw.githubusercontent.com/itsharris/itsharris.github.io/main/assets/images/Mohammad_Harris_CV%20(Github).pdf" download class="home-link">Download CV</a>
             </div>
