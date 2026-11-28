@@ -258,15 +258,23 @@
 .home-work-row > span { color: var(--home-accent); font-size: 1.6rem; transition: transform .2s; }
 .home-work-row:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
 .home-work-row:hover > span { transform: translateX(4px); }
-.home-band, .home-page .newsletter { background: var(--home-tint); color: var(--home-ink); border-radius: .65rem; }
+.home-band { background: var(--home-tint); color: var(--home-ink); border-radius: .65rem; }
 .home-process { margin: 1.75rem 0 0; padding: 1.15rem; display: flex; align-items: center; gap: 1rem 1.6rem; flex-wrap: wrap; }
 .home-process h2 { font-size: 1.4rem; font-weight: 750; }
 .home-process ol { display: flex; flex-wrap: wrap; gap: .5rem 1rem; list-style: decimal inside; flex: 1; }
 .home-process li::marker { color: var(--home-accent); }
 .home-entry { padding: .75rem 0; border-bottom: 1px solid var(--home-rule); }
 .home-page .home-section .text-gray-600 { color: var(--home-muted); }
-.home-page .newsletter { margin-top: 1.75rem; padding: 1.5rem; }
-.home-page .newsletter :is(h2,h3,p) { color: var(--home-ink); }
+.home-page .newsletter {
+    margin-top: 1.75rem;
+    padding: 1.5rem;
+    border-radius: .65rem;
+    background: #123c32;
+    color: #fff;
+}
+.home-page .newsletter button { background: #e0f5ec; color: #173c32; }
+.home-page .newsletter button:hover { background: #bfe8d7; }
+.home-page .newsletter :focus-visible { outline-color: #fff; }
 .home-page .home-background { margin-top: 1rem; }
 .home-metric { color: var(--home-accent); font-size: 1.5rem; font-weight: 750; }
 .home-page .faq-item, .home-page .faq-question { background: var(--home-paper); color: var(--home-ink); border-color: var(--home-rule); }
