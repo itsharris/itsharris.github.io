@@ -486,6 +486,34 @@
 [data-theme="dark"] .home-page .back-to-top {
     background-color: var(--home-action);
 }
+
+.home-page .home-nav {
+    width: min(1120px, calc(100% - 2rem));
+    margin: .9rem auto 0;
+    padding: .65rem 0;
+    border: 1px solid var(--home-rule);
+    border-radius: 1rem;
+    background: var(--home-tint);
+    background: color-mix(in srgb, var(--home-tint) 85%, transparent);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 6px 24px #123c3214;
+}
+.home-page .home-nav .nav-link {
+    padding: .4rem .55rem;
+    border-radius: .45rem;
+    border-bottom: 0;
+    transform: none;
+    text-underline-offset: .25em;
+}
+.home-page .home-nav a[aria-current="page"] {
+    color: var(--home-accent) !important;
+    background: var(--home-paper);
+    text-decoration: underline;
+}
+.home-page .home-nav .nav-link:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+    .home-page .home-nav .nav-link { transition: none; }
+}
 </style>
 </head>
 <body class="home-page" id="top">
