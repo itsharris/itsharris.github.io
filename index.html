@@ -174,6 +174,8 @@
     --home-accent: #00736c;
     --home-action: #00736c;
     --home-tint: #e3f4ec;
+    --home-surface: linear-gradient(135deg, #f4fcf8, #d5efe4);
+    --home-texture: repeating-linear-gradient(135deg, transparent 0 21px, #08766c09 21px 22px);
     background: var(--home-paper);
     color: var(--home-ink);
     font-family: system-ui, sans-serif;
@@ -186,6 +188,8 @@
     --home-accent: #9be0c7;
     --home-action: #08766c;
     --home-tint: #1c3930;
+    --home-surface: linear-gradient(135deg, #162f28, #204438);
+    --home-texture: repeating-linear-gradient(135deg, transparent 0 21px, #9be0c710 21px 22px);
 }
 .home-page :focus-visible { outline: 3px solid var(--home-accent); outline-offset: 4px; }
 .home-page .home-nav {
@@ -252,7 +256,6 @@
 .home-services .home-more { max-width: none; margin-top: .8rem; text-align: right; }
 .home-work-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) auto; align-items: center; gap: 1rem 1.4rem; padding: .85rem 0; border-top: 1px solid var(--home-rule); text-decoration: none; }
 .home-work-row img { width: 100%; height: clamp(6rem, 11vw, 9rem); border-radius: .5rem; object-fit: cover; background: var(--home-tint); }
-.home-work-row:nth-child(n+2) img { object-fit: contain; }
 .home-work-row h3 { font-size: clamp(1.2rem, 2.5vw, 1.65rem); font-weight: 740; line-height: 1.2; }
 .home-work-row p { margin-top: .3rem; color: var(--home-muted); }
 .home-work-row > span { color: var(--home-accent); font-size: 1.6rem; transition: transform .2s; }
@@ -332,7 +335,7 @@
         border: 0;
         border-radius: 1rem;
         background:
-            repeating-linear-gradient(135deg, transparent 0 21px, #08766c09 21px 22px),
+            var(--home-texture),
             radial-gradient(ellipse at 8% 0%, #ffffff85, transparent 56%),
             linear-gradient(125deg, #edfaf3 4%, #c9efdf 53%, #a5ddce);
         outline: 1px solid #00736c40;
@@ -382,7 +385,30 @@
         .home-work-row { transition: none; }
     }
 
-    .home-work-row .home-forum-photo { object-fit: cover; object-position: center 47%; }
+    .home-work-row .home-forum-photo { object-position: center 43%; }
+
+    .home-work-row, .home-credentials li, .home-process {
+        background: var(--home-surface);
+    }
+    .home-process, .home-page #contact {
+        background: var(--home-texture), var(--home-surface);
+        border: 1px solid var(--home-rule);
+    }
+    .home-page .newsletter {
+        background: var(--home-texture), linear-gradient(115deg, #123c32, #185448);
+    }
+    .home-page #contact {
+        margin-block: 1.5rem;
+        padding-inline: clamp(1rem, 4vw, 2rem);
+        border-radius: .85rem;
+    }
+    .home-entry {
+        padding-inline: 1rem;
+        border: 0;
+        border-left: 2px solid var(--home-rule);
+        border-radius: .3rem;
+        background: var(--home-surface);
+    }
 </style>
 </head>
 <body class="home-page" id="top">
