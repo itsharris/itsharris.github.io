@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Dr. Mohammad Harris | Industrial Decarbonisation & AI</title>
-    <meta name="description" content="PhD engineer, climate technology founder and writer on industrial AI, decarbonisation and the circular economy. Founder of Inshira Technologies, London.">
+    <title>Dr Mohammad Harris | Engineer, entrepreneur and technical adviser</title>
+    <meta name="description" content="Dr Mohammad Harris is an engineer, entrepreneur and technical adviser working across sustainable engineering, applied AI and the circular economy.">
     <link rel="canonical" href="https://drmohammadharris.co.uk/">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Dr. Mohammad Harris">
     <meta name="geo.region" content="GB">
     <meta name="geo.placename" content="London, United Kingdom">
 
-    <meta property="og:title" content="Dr. Mohammad Harris | Industrial Decarbonisation & AI">
-    <meta property="og:description" content="PhD engineer, climate technology founder and writer on industrial AI, decarbonisation and the circular economy. Founder of Inshira Technologies, London.">
+    <meta property="og:title" content="Dr Mohammad Harris | Engineer, entrepreneur and technical adviser">
+    <meta property="og:description" content="Dr Mohammad Harris is an engineer, entrepreneur and technical adviser working across sustainable engineering, applied AI and the circular economy.">
     <meta property="og:image" content="https://drmohammadharris.co.uk/assets/images/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -25,8 +25,8 @@
     <meta property="og:site_name" content="Dr. Mohammad Harris">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dr. Mohammad Harris | Industrial Decarbonisation & AI">
-    <meta name="twitter:description" content="PhD engineer, climate technology founder and writer on industrial AI, decarbonisation and the circular economy. Founder of Inshira Technologies, London.">
+    <meta name="twitter:title" content="Dr Mohammad Harris | Engineer, entrepreneur and technical adviser">
+    <meta name="twitter:description" content="Dr Mohammad Harris is an engineer, entrepreneur and technical adviser working across sustainable engineering, applied AI and the circular economy.">
     <meta name="twitter:image" content="https://drmohammadharris.co.uk/assets/images/og-card.jpg">
 
     <link rel="icon" type="image/jpeg" href="/assets/images/mohammad-harris-profile-optimized.jpg">
@@ -165,19 +165,138 @@
       ]
     }
     </script>
+<style>
+.home-page {
+    --home-ink: #111d36;
+    --home-muted: #46556b;
+    --home-paper: #fcfaf7;
+    --home-rule: #cbd2df;
+    --home-blue: #214dd1;
+    --home-action: #214dd1;
+    --home-tint: #e9effd;
+    background: var(--home-paper);
+    color: var(--home-ink);
+    font-family: system-ui, sans-serif;
+}
+[data-theme="dark"] .home-page {
+    --home-ink: #f0f3fa;
+    --home-muted: #b8c5d8;
+    --home-paper: #111929;
+    --home-rule: #42516a;
+    --home-blue: #a9c1ff;
+    --home-action: #345ce0;
+    --home-tint: #1f2e4c;
+}
+.home-page :focus-visible { outline: 3px solid var(--home-blue); outline-offset: 4px; }
+.home-page .home-nav {
+    position: relative;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--home-rule);
+    background: var(--home-paper);
+    color: var(--home-ink);
+}
+.home-page .home-nav :is(.nav-link,.nav-link-mobile,button) { color: var(--home-ink); }
+.home-page .home-nav [aria-current], .home-page .home-nav a:hover { color: var(--home-blue); }
+.home-page .home-nav [aria-current="page"] { border-color: var(--home-blue); }
+.home-page #mobile-menu { background: var(--home-tint); }
+.home-page #mobile-menu-btn { right: .75rem; }
+.home-mobile-home { font-weight: 650; }
+.home-wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+.home-hero {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: clamp(1.6rem, 5vw, 4.5rem);
+    align-items: center;
+    padding: clamp(2.5rem, 6vw, 5rem) 0;
+}
+.home-hero > * { animation: home-arrive .45s ease-out both; }
+.home-hero img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    justify-self: end;
+    border-radius: .75rem;
+    animation-delay: .08s;
+}
+.home-hero h1 { font-size: clamp(3rem, 6.6vw, 6rem); font-weight: 780; line-height: .98; letter-spacing: -.065em; }
+.home-role { margin-top: 1.2rem; font-size: clamp(1.3rem, 2.5vw, 1.95rem); line-height: 1.18; font-weight: 720; }
+.home-intro { max-width: 43ch; margin-top: .75rem; font-size: clamp(1rem, 2vw, 1.25rem); color: var(--home-muted); }
+.home-actions { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin-top: 1.35rem; }
+.home-button, .home-page .cv-download, .home-page .newsletter button {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .7rem 1rem;
+    border-radius: .45rem;
+    background: var(--home-action);
+    color: white;
+    font-weight: 650;
+    text-decoration: none;
+}
+.home-button:hover, .home-page .cv-download:hover { filter: brightness(.9); }
+.home-link, .home-page .home-section .text-teal-600 { color: var(--home-blue); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
+.home-credentials { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding: .9rem 0; border-block: 1px solid var(--home-rule); font-size: .91rem; font-weight: 650; }
+.home-section { padding: clamp(1.8rem, 4vw, 3rem) 0; border-bottom: 1px solid var(--home-rule); scroll-margin-top: 1rem; }
+.home-title { margin-bottom: 1rem; font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.04; letter-spacing: -.05em; font-weight: 760; }
+.home-services { display: grid; grid-template-columns: 1fr 2fr; gap: 1.5rem 3rem; }
+.home-services > div > p { max-width: 30ch; color: var(--home-muted); font-size: 1.1rem; }
+.home-page details { margin-bottom: .5rem; border: 1px solid var(--home-rule); border-radius: .45rem; }
+.home-page details summary { display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .75rem 1rem; cursor: pointer; font-weight: 700; list-style: none; }
+.home-page details summary::-webkit-details-marker { display: none; }
+.home-page details summary::after { content: '+'; color: var(--home-blue); font-size: 1.2rem; }
+.home-page details[open] summary { background: var(--home-tint); border-radius: .4rem .4rem 0 0; }
+.home-page details[open] summary::after { content: '−'; }
+.home-page details > div { padding: 1rem; }
+.home-page details h3 { font-weight: 700; }
+.home-page details p + p { margin-top: .65rem; }
+.home-services .home-more { max-width: none; margin-top: .8rem; text-align: right; }
+.home-work-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) auto; align-items: center; gap: 1rem 1.4rem; padding: .85rem 0; border-top: 1px solid var(--home-rule); text-decoration: none; }
+.home-work-row img { width: 100%; height: clamp(6rem, 11vw, 9rem); border-radius: .5rem; object-fit: cover; background: var(--home-tint); }
+.home-work-row:nth-child(n+2) img { object-fit: contain; }
+.home-work-row h3 { font-size: clamp(1.2rem, 2.5vw, 1.65rem); font-weight: 740; line-height: 1.2; }
+.home-work-row p { margin-top: .3rem; color: var(--home-muted); }
+.home-work-row > span { color: var(--home-blue); font-size: 1.6rem; transition: transform .2s; }
+.home-work-row:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
+.home-work-row:hover > span { transform: translateX(4px); }
+.home-band, .home-page .newsletter { background: var(--home-tint); color: var(--home-ink); border-radius: .65rem; }
+.home-process { margin: 1.75rem 0 0; padding: 1.15rem; display: flex; align-items: center; gap: 1rem 1.6rem; flex-wrap: wrap; }
+.home-process h2 { font-size: 1.4rem; font-weight: 750; }
+.home-process ol { display: flex; flex-wrap: wrap; gap: .5rem 1rem; list-style: decimal inside; flex: 1; }
+.home-process li::marker { color: var(--home-blue); }
+.home-entry { padding: .75rem 0; border-bottom: 1px solid var(--home-rule); }
+.home-page .home-section .text-gray-600 { color: var(--home-muted); }
+.home-page .newsletter { margin-top: 1.75rem; padding: 1.5rem; }
+.home-page .newsletter :is(h2,h3,p) { color: var(--home-ink); }
+.home-page .home-background { margin-top: 1rem; }
+.home-metric { color: var(--home-blue); font-size: 1.5rem; font-weight: 750; }
+.home-page .faq-item, .home-page .faq-question { background: var(--home-paper); color: var(--home-ink); border-color: var(--home-rule); }
+.home-page .faq-answer { background: var(--home-paper); color: var(--home-muted); }
+.home-page #contact .flex { align-items: center; }
+@keyframes home-arrive { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 767px) {
+    .home-wrap { width: calc(100% - 2rem); }
+    .home-hero, .home-services { grid-template-columns: 1fr; }
+    .home-hero img { justify-self: start; width: min(100%, 320px); }
+    .home-work-row { grid-template-columns: 1fr auto; }
+    .home-work-row img { grid-column: 1 / -1; height: 9rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .home-hero > * { animation: none; }
+    .home-work-row > span { transition: none; }
+}
+</style>
 </head>
-<body class="bg-gray-100 text-gray-800" id="top">
-    <div class="preloader" id="preloader"><div class="loader" role="status" aria-label="Loading"></div></div>
+<body class="home-page" id="top">
     <a class="skip-link" href="#main">Skip to main content</a>
-    <nav class="site-nav gradient-bg py-4 shadow-lg" aria-label="Primary">
+    <nav class="site-nav home-nav" aria-label="Primary">
         <div class="container mx-auto px-4">
             <div class="flex justify-center items-center relative">
                 <div class="hidden md:flex flex-wrap justify-center gap-4 lg:gap-5 items-center">
                     <a href="/" class="nav-link text-white font-semibold" aria-current="page">Home</a>
                     <a href="/about" class="nav-link text-white font-semibold">About</a>
+                    <a href="/services" class="nav-link text-white font-semibold">Services</a>
                     <a href="/research" class="nav-link text-white font-semibold">Research</a>
                     <a href="/writing" class="nav-link text-white font-semibold">Writing</a>
-                    <a href="/services" class="nav-link text-white font-semibold">Services</a>
                     <a href="/contact" class="nav-link text-white font-semibold">Contact</a>
                     <button type="button" data-theme-toggle class="theme-toggle" aria-label="Toggle dark mode">
                         <i data-theme-icon class="fas fa-moon" aria-hidden="true"></i>
@@ -189,14 +308,14 @@
                 <button id="mobile-menu-btn" class="md:hidden text-white text-3xl focus:outline-none absolute right-0" aria-label="Toggle navigation menu" aria-controls="mobile-menu" aria-expanded="false">
                     <i class="fas fa-bars" aria-hidden="true"></i>
                 </button>
-                <span class="md:hidden text-white font-semibold">Dr. Mohammad Harris</span>
+                <a href="/" class="md:hidden home-mobile-home" aria-current="page">Home</a>
             </div>
             <div id="mobile-menu" class="md:hidden hidden flex-col bg-gradient-to-b from-teal-800 to-[#1a3c5e] mt-4 rounded-lg shadow-2xl overflow-hidden">
                 <a href="/" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700" aria-current="page">Home</a>
                 <a href="/about" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700">About</a>
+                <a href="/services" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700">Services</a>
                 <a href="/research" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700">Research</a>
                 <a href="/writing" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700">Writing</a>
-                <a href="/services" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700">Services</a>
                 <a href="/contact" class="nav-link-mobile text-white font-semibold py-3 px-6 border-b border-teal-700">Contact</a>
                 <div class="py-3 px-6 flex flex-col gap-3">
                     <button type="button" data-theme-toggle class="theme-toggle text-white text-left flex items-center gap-2">
@@ -209,26 +328,119 @@
             </div>
         </div>
     </nav>
-    <header class="header-bg text-white text-center py-20">
-        <h1 class="text-4xl md:text-5xl font-bold mb-2 header-text">Dr. Mohammad Harris</h1>
-        <p class="text-xl md:text-2xl font-semibold header-text">PhD engineer and climate tech founder.<br>Industrial AI for more efficient, less wasteful factories.</p>
-        <p class="text-lg md:text-xl header-text">Founder, Inshira Technologies</p>
-        <p class="text-base md:text-lg mt-1 header-text">PhD, MRes, BEng (Hons) | FHEA, MIET, CEng (Pending)</p>
-        <div class="mt-6 flex flex-wrap justify-center gap-3 header-text">
-            <a href="/services" class="cv-download">See how I work with manufacturers</a>
-            <a href="/contact" class="cv-download" style="background-color:#1a3c5e;">Get in touch</a>
-        </div>
-    </header>
-    <main id="main" class="container mx-auto px-4 md:px-12 py-12">
 
-        <!-- About summary -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="about" aria-labelledby="about-heading">
-            <h2 id="about-heading" class="text-3xl font-semibold text-teal-800 mb-4">About Me</h2>
+    <main id="main" class="home-wrap">
+        <header class="home-hero">
+            <div>
+                <h1>Dr Mohammad Harris</h1>
+                <p class="home-role">Engineer, entrepreneur and technical adviser</p>
+                <p class="home-intro">My work spans sustainable engineering, applied AI and the circular economy.</p>
+                <div class="home-actions">
+                    <a class="home-button" href="#what-i-do">View my services</a>
+                    <a class="home-link" href="#current">Explore my work</a>
+                </div>
+            </div>
+            <img src="/assets/images/mohammad-harris-profile-optimized.jpg" alt="Dr Mohammad Harris" width="400" height="400" fetchpriority="high">
+        </header>
+        <ul class="home-credentials" aria-label="Professional credentials">
+            <li>PhD in Sustainable Engineering</li>
+            <li>EPSRC Peer Review College member</li>
+            <li>Horizon Europe expert evaluator</li>
+        </ul>
+        <section class="home-section home-services" id="what-i-do" aria-labelledby="what-heading">
+            <div>
+                <h2 class="home-title" id="what-heading">Services</h2>
+                <p>Choose a technical direction, assess a technology or turn an idea into a project.</p>
+            </div>
+            <div>
+                <details name="home-service" open>
+                    <summary>Technical strategy</summary>
+                    <div><h3>Which direction should we take?</h3><p>Bring me in when you have competing priorities or several technical routes to consider.</p><p><strong>What you’ll get</strong><br>A comparison of the options, trade-offs and recommended next steps.</p></div>
+                </details>
+                <details name="home-service">
+                    <summary>Technology evaluation</summary>
+                    <div><h3>Is this technology ready for a pilot?</h3><p>Bring me in to assess a vendor proposal, an applied AI use case or a new engineering approach.</p><p><strong>What you’ll get</strong><br>An evidence review, the main risks and assumptions, and criteria for deciding whether to proceed.</p></div>
+                </details>
+                <details name="home-service">
+                    <summary>Project development</summary>
+                    <div><h3>How do we turn this idea into a project?</h3><p>Bring me in when you need a scope a delivery team or research partner can work from.</p><p><strong>What you’ll get</strong><br>A proposed scope, milestones, evidence requirements and measures of success.</p></div>
+                </details>
+                <p class="home-more"><a class="home-link" href="/services">See all services <span aria-hidden="true">→</span></a></p>
+            </div>
+        </section>
+        <section class="home-section" id="current" aria-labelledby="current-heading">
+            <h2 class="home-title" id="current-heading">Current work</h2>
+            <div class="home-work" id="projects">
+                <a href="/services" class="home-work-row">
+                    <img src="/assets/images/phd.jpg" alt="" width="640" height="240" loading="lazy">
+                    <div><h3>Technical advisory</h3><p>I help teams assess technologies, weigh technical options and shape projects.</p></div><span aria-hidden="true">→</span>
+                </a>
+                <a href="https://www.inshira.co.uk/" class="home-work-row">
+                    <img src="https://www.inshira.co.uk/assets/og-image.png" alt="" width="640" height="240" loading="lazy">
+                    <div><h3>Inshira Technologies</h3><p>I lead Inshira’s work on industrial AI for operational efficiency and waste reduction.</p></div><span aria-hidden="true">→</span>
+                </a>
+                <a href="https://luma.com/f7nos6nj" class="home-work-row">
+                    <img src="https://images.lumacdn.com/event-social/id/db50b849-ea69-4751-8e3d-762c0937b094.png" alt="" width="640" height="240" loading="lazy">
+                    <div><h3>Climate Intelligence Forum</h3><p>I convene conversations across climate technology, engineering and investment.</p></div><span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+        <section class="home-band home-process" aria-labelledby="process-heading">
+            <h2 id="process-heading">Working together</h2>
+            <ol><li>Scope the decision</li><li>Review the evidence</li><li>Recommend next steps</li></ol>
+            <a class="home-button" href="/contact">Discuss a project</a>
+        </section>
+<section class="home-section" id="publications" aria-labelledby="publications-heading">
+            <h2 id="publications-heading" class="home-title">Selected Publications</h2>
+            <ul class="space-y-3">
+                <li class="home-entry">
+                    <p class="font-semibold"><a href="https://doi.org/10.1016/j.jclepro.2025.146731" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Implementing circular economy principles in micro heat sink development: a techno-economic-sustainability analysis</a></p>
+                    <p class="text-sm text-gray-600"><em>Journal of Cleaner Production</em>, Elsevier &mdash; Harris &amp; Wu, 2025</p>
+                </li>
+                <li class="home-entry">
+                    <p class="font-semibold"><a href="https://doi.org/10.1016/j.ijheatmasstransfer.2024.126581" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Assessing thermohydraulic performance in novel micro pin-fin heat sinks</a></p>
+                    <p class="text-sm text-gray-600"><em>International Journal of Heat and Mass Transfer</em>, Elsevier &mdash; Harris, Babar &amp; Wu, 2024</p>
+                </li>
+                <li class="home-entry">
+                    <p class="font-semibold"><a href="https://doi.org/10.1016/j.tsep.2024.102606" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Heat transfer optimisation using novel biomorphic pin-fin heat sinks</a></p>
+                    <p class="text-sm text-gray-600"><em>Thermal Science and Engineering Progress</em>, Elsevier &mdash; Harris, Wu et al., 2024</p>
+                </li>
+            </ul>
+            <p class="text-center mt-6"><a href="/research" class="text-teal-600 hover:underline font-semibold text-lg">See all publications and research <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
+        </section>
+<section class="home-section" id="writing" aria-labelledby="writing-heading">
+            <h2 id="writing-heading" class="home-title">Recent Writing</h2>
+            <ul class="space-y-3">
+                <li class="home-entry">
+                    <p class="font-semibold"><a href="/articles/industrial-decarbonisation-funding-2026" class="text-teal-600 hover:underline">The Fund Your Decarbonisation Plan Was Built On Has Closed</a></p>
+                    <p class="text-sm text-gray-600">The IETF was cancelled in July 2025 and the SME feasibility route closed in December. What is actually left for SME factories. 5 Sep 2026</p>
+                </li>
+                <li class="home-entry">
+                    <p class="font-semibold"><a href="https://engx.theiet.org/b/blogs/posts/industrial-waste-passport" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Why Stop at the Digital Product Passport: Should Industrial Waste Have a Passport of Its Own?</a></p>
+                    <p class="text-sm text-gray-600">A case for recording the origin, composition and condition of industrial waste so the data supports prevention, not just disposal cost. IET EngX, Aug 2026</p>
+                </li>
+                <li class="home-entry">
+                    <p class="font-semibold"><a href="https://www.linkedin.com/pulse/most-valuable-thing-we-built-q2-wasnt-software-dr-mohammad-harris-hz0te/" target="_blank" rel="noopener" class="text-teal-600 hover:underline">The Most Valuable Thing We Built in Q2 Wasn't Software</a></p>
+                    <p class="text-sm text-gray-600">A field reflection on the operational visibility gap inside manufacturers. LinkedIn, Jul 2026</p>
+                </li>
+            </ul>
+            <p class="text-center mt-6"><a href="/writing" class="text-teal-600 hover:underline font-semibold text-lg">Read all articles <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
+        </section>
+<section class="home-section newsletter" id="subscribe" aria-labelledby="home-subscribe-heading">
+            <h3 id="home-subscribe-heading" class="text-2xl font-semibold mb-2">Notes on Industrial Intelligence</h3>
+            <p>One email a month on where value actually leaks in physical operations, and what I'm learning building diagnostic tools with UK manufacturers.</p>
+            <form class="newsletter-form" action="https://formspree.io/f/xwpaeqnj" method="POST">
+                <input type="hidden" name="_subject" value="Newsletter signup">
+                <input type="hidden" name="list" value="Notes on Industrial Intelligence">
+                <label class="sr-only" for="home-subscribe-email">Your email address</label>
+                <input id="home-subscribe-email" type="email" name="email" placeholder="you@company.com" required autocomplete="email">
+                <button type="submit">Subscribe</button>
+            </form>
+            <p class="newsletter-note">One email a month. No sales sequences. Unsubscribe whenever.</p>
+        </section>
+<section class="home-section" id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading" class="home-title">About</h2>
             <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
-                <img src="/assets/images/mohammad-harris-profile-optimized.jpg"
-                     alt="Dr. Mohammad Harris, AI manufacturing consultant and climate technology founder, London"
-                     class="w-48 h-48 rounded-full object-cover profile-photo"
-                     width="192" height="192">
                 <div>
                     <p class="text-lg mb-4">I'm a UK-based climate and clean technology founder working at the intersection of AI-enabled manufacturing, sustainable engineering, and circular systems. My work focuses on building applied, data-driven tools for sustainable manufacturing that help SME manufacturers improve resource efficiency, reduce waste, and operate within real-world technical and commercial constraints.</p>
                     <p class="text-lg mb-4">I'm currently the Managing Director of <a href="https://www.inshira.co.uk/" target="_blank" rel="noopener" class="text-teal-600 hover:underline"><strong>Inshira Technologies</strong></a>, where I develop AI-enabled manufacturing and circular economy products &mdash; from customer discovery and MVP development to early pilot deployments with UK and European manufacturers.</p>
@@ -240,11 +452,7 @@
                 <p class="font-semibold text-teal-800 mb-2"><i class="fas fa-globe" aria-hidden="true"></i> Languages &amp; Global Reach</p>
                 <p>Fluent in <strong>English</strong> and <strong>Bangla</strong> | Proficient in <strong>Hindi</strong> and <strong>Urdu</strong> (B2) | Basic <strong>French</strong> and <strong>Spanish</strong> (A2) | <strong>German</strong> and <strong>Arabic</strong> (learning)</p>
             </div>
-        </section>
-
-        <!-- Current work -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="current" aria-labelledby="current-heading">
-            <h2 id="current-heading" class="text-3xl font-semibold text-teal-800 mb-4">Current Work</h2>
+        <details class="home-background"><summary>Inshira leadership and impact</summary><div>
             <div class="project-card bg-gray-50 rounded-lg p-5">
                 <div class="flex items-start gap-4 mb-4">
                     <i class="fas fa-rocket text-teal-800 text-4xl mt-1" aria-hidden="true"></i>
@@ -273,134 +481,22 @@
                 <p class="font-semibold text-teal-800 mb-2"><i class="fas fa-lightbulb" aria-hidden="true"></i> Impact Metrics</p>
                 <div class="grid md:grid-cols-3 gap-4 mt-3">
                     <div class="text-center">
-                        <p class="counter" data-target="1000000" data-format="currency">0</p>
+                        <p class="home-metric">£1,000,000+</p>
                         <p class="text-sm">Research funding secured</p>
                     </div>
                     <div class="text-center">
-                        <p class="counter" data-target="20">0</p>
+                        <p class="home-metric">20+</p>
                         <p class="text-sm">International partners</p>
                     </div>
                     <div class="text-center">
-                        <p class="counter" data-target="16">0</p>
+                        <p class="home-metric">16+</p>
                         <p class="text-sm">Publications</p>
                     </div>
                 </div>
             </div>
-        </section>
-
-        <!-- What I do -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="what-i-do" aria-labelledby="what-heading">
-            <h2 id="what-heading" class="text-3xl font-semibold text-teal-800 mb-4">What I Do</h2>
-            <div class="grid md:grid-cols-3 gap-5">
-                <div class="tile">
-                    <div class="tile-icon mb-4"><i class="fas fa-industry" aria-hidden="true"></i></div>
-                    <h3 class="font-semibold text-gray-800 mb-2">Manufacturing Diagnostics</h3>
-                    <p class="text-gray-600 text-sm">Process-level analysis of energy consumption, material flows, and production inefficiency &mdash; before investment decisions are made.</p>
-                </div>
-                <div class="tile">
-                    <div class="tile-icon mb-4"><i class="fas fa-leaf" aria-hidden="true"></i></div>
-                    <h3 class="font-semibold text-gray-800 mb-2">Decarbonisation Strategy</h3>
-                    <p class="text-gray-600 text-sm">Evidence-based roadmaps for SME manufacturers, from baseline measurement to prioritised interventions and green finance readiness.</p>
-                </div>
-                <div class="tile">
-                    <div class="tile-icon mb-4"><i class="fas fa-robot" aria-hidden="true"></i></div>
-                    <h3 class="font-semibold text-gray-800 mb-2">AI for Industrial Systems</h3>
-                    <p class="text-gray-600 text-sm">Technical advisory on deploying machine learning in real manufacturing environments, grounded in applied research.</p>
-                </div>
-            </div>
-            <p class="text-center mt-6"><a href="/services" class="text-teal-600 hover:underline font-semibold text-lg">See all services <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-        </section>
-
-        <!-- Featured projects -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="projects" aria-labelledby="projects-heading">
-            <h2 id="projects-heading" class="text-3xl font-semibold text-teal-800 mb-4">Featured Projects</h2>
-            <div class="project-card bg-gray-50 rounded-lg p-5 mb-6">
-                <img src="/assets/images/microflotec.jpeg"
-                     alt="Micro-FloTec Horizon Europe project: compact heat transfer systems for EVs and aerospace, coordinated by Dr. Mohammad Harris"
-                     class="w-full h-80 object-cover rounded-lg mb-4" loading="lazy" width="800" height="320">
-                <h3 class="text-2xl font-semibold text-teal-800">Micro-FloTec: Advanced Heat Transfer Technologies</h3>
-                <p class="text-gray-600 mb-3"><strong>Horizon Europe (Marie Sk&#322;odowska-Curie Actions)</strong> | Project Research Manager | 2022&ndash;2025</p>
-                <p class="mb-3">Compact heat transfer and thermal management systems for EVs, aerospace, and renewable energy storage. Coordinated 17+ international partners with a &pound;800,000+ budget.</p>
-                <div class="mb-4"><span class="badge">Horizon Europe</span><span class="badge">Heat Transfer</span><span class="badge">ML Optimisation</span></div>
-            </div>
-            <div class="project-card bg-gray-50 rounded-lg p-5 mb-6">
-                <img src="/assets/images/phd.jpg"
-                     alt="PhD research on thermal management using machine learning at University of Hertfordshire, Dr. Mohammad Harris"
-                     class="w-full h-80 object-cover rounded-lg mb-4" loading="lazy" width="800" height="320">
-                <h3 class="text-2xl font-semibold text-teal-800">Enhancing Thermal Management through Machine Learning</h3>
-                <p class="text-gray-600 mb-3"><strong>PhD Research &mdash; University of Hertfordshire</strong> | Principal Investigator | 2021&ndash;2025</p>
-                <p class="mb-3"><strong>Results:</strong> 30&ndash;70% heat transfer improvement, 60&ndash;70% computational reduction, 43% cost reduction, 29% energy savings, 19% lower emissions.</p>
-                <div class="mb-4"><span class="badge">Machine Learning</span><span class="badge">Bio-inspired Design</span><span class="badge">Sustainable Technologies</span></div>
-            </div>
-            <div class="project-card bg-gray-50 rounded-lg p-5 mb-6">
-                <img src="/assets/images/carbon13-cohort9-optimized.jpg"
-                     alt="Carbon13 Cambridge climate tech venture builder Cohort 9, Dr. Mohammad Harris"
-                     class="w-full h-80 object-cover object-[50%_85%] rounded-lg mb-4" loading="lazy" width="800" height="320">
-                <h3 class="text-2xl font-semibold text-teal-800">Carbon13 Venture Builder (Cambridge, Cohort 9)</h3>
-                <p class="text-gray-600 mb-3"><strong>Carbon13</strong> | Climate Tech Entrepreneur | 2025</p>
-                <p class="mb-3">Selected as one of 80 innovators from hundreds of applicants for Cambridge's leading climate tech venture builder, focused on decarbonisation solutions.</p>
-                <div class="mb-4"><span class="badge">Climate Tech</span><span class="badge">Venture Building</span><span class="badge">Decarbonisation</span></div>
-            </div>
-            <p class="text-center mt-4"><a href="/research" class="text-teal-600 hover:underline font-semibold text-lg">View all six projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-        </section>
-
-        <!-- Selected publications -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="publications" aria-labelledby="publications-heading">
-            <h2 id="publications-heading" class="text-3xl font-semibold text-teal-800 mb-4">Selected Publications</h2>
-            <ul class="space-y-3">
-                <li class="bg-gray-50 p-3 rounded-lg">
-                    <p class="font-semibold"><a href="https://doi.org/10.1016/j.jclepro.2025.146731" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Implementing circular economy principles in micro heat sink development: a techno-economic-sustainability analysis</a></p>
-                    <p class="text-sm text-gray-600"><em>Journal of Cleaner Production</em>, Elsevier &mdash; Harris &amp; Wu, 2025</p>
-                </li>
-                <li class="bg-gray-50 p-3 rounded-lg">
-                    <p class="font-semibold"><a href="https://doi.org/10.1016/j.ijheatmasstransfer.2024.126581" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Assessing thermohydraulic performance in novel micro pin-fin heat sinks</a></p>
-                    <p class="text-sm text-gray-600"><em>International Journal of Heat and Mass Transfer</em>, Elsevier &mdash; Harris, Babar &amp; Wu, 2024</p>
-                </li>
-                <li class="bg-gray-50 p-3 rounded-lg">
-                    <p class="font-semibold"><a href="https://doi.org/10.1016/j.tsep.2024.102606" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Heat transfer optimisation using novel biomorphic pin-fin heat sinks</a></p>
-                    <p class="text-sm text-gray-600"><em>Thermal Science and Engineering Progress</em>, Elsevier &mdash; Harris, Wu et al., 2024</p>
-                </li>
-            </ul>
-            <p class="text-center mt-6"><a href="/research" class="text-teal-600 hover:underline font-semibold text-lg">See all publications and research <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-        </section>
-
-        <!-- Recent writing -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="writing" aria-labelledby="writing-heading">
-            <h2 id="writing-heading" class="text-3xl font-semibold text-teal-800 mb-4">Recent Writing</h2>
-            <ul class="space-y-3">
-                <li class="bg-gray-50 p-3 rounded-lg">
-                    <p class="font-semibold"><a href="/articles/industrial-decarbonisation-funding-2026" class="text-teal-600 hover:underline">The Fund Your Decarbonisation Plan Was Built On Has Closed</a></p>
-                    <p class="text-sm text-gray-600">The IETF was cancelled in July 2025 and the SME feasibility route closed in December. What is actually left for SME factories. 5 Sep 2026</p>
-                </li>
-                <li class="bg-gray-50 p-3 rounded-lg">
-                    <p class="font-semibold"><a href="https://engx.theiet.org/b/blogs/posts/industrial-waste-passport" target="_blank" rel="noopener" class="text-teal-600 hover:underline">Why Stop at the Digital Product Passport: Should Industrial Waste Have a Passport of Its Own?</a></p>
-                    <p class="text-sm text-gray-600">A case for recording the origin, composition and condition of industrial waste so the data supports prevention, not just disposal cost. IET EngX, Aug 2026</p>
-                </li>
-                <li class="bg-gray-50 p-3 rounded-lg">
-                    <p class="font-semibold"><a href="https://www.linkedin.com/pulse/most-valuable-thing-we-built-q2-wasnt-software-dr-mohammad-harris-hz0te/" target="_blank" rel="noopener" class="text-teal-600 hover:underline">The Most Valuable Thing We Built in Q2 Wasn't Software</a></p>
-                    <p class="text-sm text-gray-600">A field reflection on the operational visibility gap inside manufacturers. LinkedIn, Jul 2026</p>
-                </li>
-            </ul>
-            <p class="text-center mt-6"><a href="/writing" class="text-teal-600 hover:underline font-semibold text-lg">Read all articles <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-        </section>
-
-        <!-- Newsletter -->
-        <section class="section fade-in newsletter mb-8" id="subscribe" aria-labelledby="home-subscribe-heading">
-            <h3 id="home-subscribe-heading" class="text-2xl font-semibold mb-2">Notes on Industrial Intelligence</h3>
-            <p>One email a month on where value actually leaks in physical operations, and what I'm learning building diagnostic tools with UK manufacturers.</p>
-            <form class="newsletter-form" action="https://formspree.io/f/xwpaeqnj" method="POST">
-                <input type="hidden" name="_subject" value="Newsletter signup">
-                <input type="hidden" name="list" value="Notes on Industrial Intelligence">
-                <label class="sr-only" for="home-subscribe-email">Your email address</label>
-                <input id="home-subscribe-email" type="email" name="email" placeholder="you@company.com" required autocomplete="email">
-                <button type="submit">Subscribe</button>
-            </form>
-            <p class="newsletter-note">One email a month. No sales sequences. Unsubscribe whenever.</p>
-        </section>
-
-        <!-- FAQ -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6 mb-8" id="faq" aria-labelledby="faq-heading">
-            <h2 id="faq-heading" class="text-3xl font-semibold text-teal-800 mb-4">Frequently Asked Questions</h2>
+        </div></details></section>
+<section class="home-section" id="faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="home-title">Frequently Asked Questions</h2>
             <p class="text-gray-600 mb-6">Common questions about my background, expertise, and the kind of work I do.</p>
 
             <div class="faq-item">
@@ -433,17 +529,16 @@
                 </div>
             </div>
         </section>
-
-        <!-- Contact CTA -->
-        <section class="section section-card fade-in bg-white rounded-lg shadow-lg p-6" id="contact" aria-labelledby="contact-heading">
-            <h2 id="contact-heading" class="text-3xl font-semibold text-teal-800 mb-4">Let's Connect</h2>
+<section class="home-section" id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading" class="home-title">Let's Connect</h2>
             <p class="text-lg mb-6">Open to collaboration in climate technology, sustainable innovation, and AI-driven solutions &mdash; consulting, partnerships, and advisory roles in decarbonisation ventures.</p>
             <div class="flex flex-wrap gap-3">
-                <a href="/contact" class="cv-download"><i class="fas fa-paper-plane" aria-hidden="true"></i> Contact me</a>
+                <a href="/contact" class="cv-download"><i class="fas fa-paper-plane" aria-hidden="true"></i> Discuss a project</a>
                 <a href="mailto:harris@inshira.co.uk" class="cv-download" style="background-color:#1a3c5e;"><i class="fas fa-envelope" aria-hidden="true"></i> harris@inshira.co.uk</a>
+                <a href="https://www.linkedin.com/in/dr-mohammad-harris" class="home-link">LinkedIn</a>
+                <a href="https://raw.githubusercontent.com/itsharris/itsharris.github.io/main/assets/images/Mohammad_Harris_CV%20(Github).pdf" download class="home-link">Download CV</a>
             </div>
         </section>
-
     </main>
     <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></a>
 
