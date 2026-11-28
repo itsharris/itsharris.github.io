@@ -284,6 +284,86 @@
     .home-hero > * { animation: none; }
     .home-work-row > span { transition: none; }
 }
+
+    .home-hero {
+        margin-top: clamp(1rem, 3vw, 2rem);
+        padding: clamp(1.5rem, 5vw, 4rem);
+        border-radius: 1.25rem;
+        background: linear-gradient(125deg, #142759 5%, #2045a8 72%, #2e56c2);
+        color: #fff;
+    }
+    .home-hero img {
+        border: 1px solid #ffffff59;
+        border-radius: .9rem;
+        box-shadow: 0 16px 42px #10204555;
+    }
+    .home-hero .home-intro { color: #e1eaff; }
+    .home-hero .home-button { background: #e7f0ff; color: #172b63; }
+    .home-hero .home-link { color: #fff; }
+    .home-hero :focus-visible { outline-color: #fff; }
+    .home-credentials {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: stretch;
+        gap: .75rem;
+        padding: 0;
+        margin: 1rem 0 0;
+        border: 0;
+    }
+    .home-credentials li {
+        display: flex;
+        align-items: center;
+        padding: .85rem 1rem;
+        border-left: 3px solid var(--home-blue);
+        border-radius: .4rem;
+        background: var(--home-tint);
+    }
+    .home-services {
+        margin-top: clamp(1.5rem, 4vw, 2.75rem);
+        padding: clamp(1.25rem, 4vw, 2.5rem);
+        border: 0;
+        border-radius: 1rem;
+        background: var(--home-tint);
+    }
+    .home-services details { background: var(--home-paper); }
+    .home-services details[open] summary {
+        background: var(--home-action);
+        color: #fff;
+    }
+    .home-services details[open] summary::after { color: #fff; }
+    .home-work { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .home-work-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-rows: auto 1fr;
+        align-items: start;
+        gap: .85rem;
+        padding: 0 1rem 1rem;
+        overflow: hidden;
+        border: 1px solid var(--home-rule);
+        border-radius: .85rem;
+        background: var(--home-tint);
+        transition: box-shadow .2s ease, border-color .2s ease;
+    }
+    .home-work-row:hover { border-color: var(--home-blue); box-shadow: 0 9px 26px #152d6222; }
+    .home-work-row img {
+        grid-column: 1 / -1;
+        width: calc(100% + 2rem);
+        max-width: none;
+        height: clamp(8rem, 14vw, 11rem);
+        margin-inline: -1rem;
+        border-radius: 0;
+        background: #dbe6fa;
+    }
+    .home-work-row > span { line-height: 1; }
+    .home-process { border: 1px solid var(--home-rule); }
+    @media (max-width: 767px) {
+        .home-credentials { grid-template-columns: 1fr; gap: .5rem; }
+        .home-work { grid-template-columns: 1fr; }
+        .home-work-row img { height: clamp(9rem, 35vw, 13rem); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .home-work-row { transition: none; }
+    }
 </style>
 </head>
 <body class="home-page" id="top">
@@ -344,7 +424,7 @@
         </header>
         <ul class="home-credentials" aria-label="Professional credentials">
             <li>PhD in Sustainable Engineering</li>
-            <li>EPSRC Peer Review College member</li>
+            <li>MRes, BEng (Hons), PGCertHE, FHEA, MIET</li>
             <li>Horizon Europe expert evaluator</li>
         </ul>
         <section class="home-section home-services" id="what-i-do" aria-labelledby="what-heading">
