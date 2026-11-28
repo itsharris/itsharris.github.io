@@ -264,8 +264,16 @@
 .home-band { background: var(--home-tint); color: var(--home-ink); border-radius: .65rem; }
 .home-process { margin: 1.75rem 0 0; padding: 1.15rem; display: flex; align-items: center; gap: 1rem 1.6rem; flex-wrap: wrap; }
 .home-process h2 { font-size: 1.4rem; font-weight: 750; }
-.home-process ol { display: flex; flex-wrap: wrap; gap: .5rem 1rem; list-style: decimal inside; flex: 1; }
-.home-process li::marker { color: var(--home-accent); }
+    .home-process ol {
+        order: 1;
+        flex-basis: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: .75rem;
+        list-style: none;
+    }
+    .home-process details { margin: 0; background: var(--home-paper); }
+    .home-process .home-button { margin-left: auto; }
 .home-entry { padding: .75rem 0; border-bottom: 1px solid var(--home-rule); }
 .home-page .home-section .text-gray-600 { color: var(--home-muted); }
 .home-page .newsletter {
@@ -385,6 +393,65 @@
         .home-work-row { transition: none; }
     }
 
+    .work-image {
+        grid-column: 1 / -1;
+        margin-inline: -1rem;
+        overflow: hidden;
+    }
+    .home-work-row .work-image img {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+    .portrait-frame {
+        position: relative;
+        width: min(100%, 400px);
+        justify-self: end;
+        animation-delay: .08s;
+    }
+    .portrait-frame::before, .portrait-frame::after {
+        position: absolute;
+        z-index: 1;
+        width: 24%;
+        height: 24%;
+        content: "";
+        pointer-events: none;
+        border: solid #a9ebd4;
+        border-width: 0;
+    }
+    .portrait-frame::before {
+        top: .55rem;
+        left: .55rem;
+        border-width: 2px 0 0 2px;
+        border-top-left-radius: .4rem;
+        transform-origin: top left;
+    }
+    .portrait-frame::after {
+        bottom: .55rem;
+        right: .55rem;
+        border-width: 0 2px 2px 0;
+        border-bottom-right-radius: .4rem;
+        transform-origin: bottom right;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+        .portrait-frame::before, .portrait-frame::after {
+            animation: portrait-corners .65s .15s ease-out both;
+        }
+        .work-image img { transition: transform .28s ease; }
+        .home-work-row:focus-visible img { transform: scale(1.035); }
+        .home-work-row:focus-visible > span { transform: translateX(4px); }
+    }
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+        .home-work-row:hover img { transform: scale(1.035); }
+    }
+    @keyframes portrait-corners {
+        from { opacity: 0; transform: scale(.2); }
+        to { opacity: 1; transform: scale(1); }
+    }
+    @media (max-width: 767px) {
+        .portrait-frame { width: min(100%, 320px); justify-self: start; }
+        .home-process ol { grid-template-columns: 1fr; }
+    }
     .home-work-row .home-forum-photo { object-position: center 43%; }
 
     .home-work-row, .home-credentials li, .home-process {
@@ -465,7 +532,9 @@
                     <a class="home-link" href="#current">Explore My Work</a>
                 </div>
             </div>
-            <img src="/assets/images/mohammad-harris-profile-optimized.jpg" alt="Dr Mohammad Harris" width="400" height="400" fetchpriority="high">
+            <div class="portrait-frame">
+                <img src="/assets/images/mohammad-harris-profile-optimized.jpg" alt="Dr Mohammad Harris" width="400" height="400" fetchpriority="high">
+            </div>
         </header>
         <ul class="home-credentials" aria-label="Professional credentials">
             <li>PhD in Sustainable Engineering</li>
@@ -497,23 +566,36 @@
             <h2 class="home-title" id="current-heading">Current Work</h2>
             <div class="home-work" id="projects">
                 <a href="/services" class="home-work-row">
-                    <img src="/assets/images/phd.jpg" alt="" width="640" height="240" loading="lazy">
+                    <div class="work-image"><img src="/assets/images/phd.jpg" alt="" width="640" height="240" loading="lazy"></div>
                     <div><h3>Technical Advisory</h3><p>I help teams assess technologies, weigh technical options and shape projects.</p></div><span aria-hidden="true">→</span>
                 </a>
                 <a href="https://www.inshira.co.uk/" class="home-work-row">
-                    <img src="https://www.inshira.co.uk/assets/og-image.png" alt="" width="640" height="240" loading="lazy">
+                    <div class="work-image"><img src="https://www.inshira.co.uk/assets/og-image.png" alt="" width="640" height="240" loading="lazy"></div>
                     <div><h3>Inshira Technologies</h3><p>I lead Inshira’s work on industrial AI for operational efficiency and waste reduction.</p></div><span aria-hidden="true">→</span>
                 </a>
                 <a href="https://luma.com/f7nos6nj" class="home-work-row">
-                    <img class="home-forum-photo" src="/cliform-chapter-2-group.webp" alt="Group photo at Climate Intelligence Forum Chapter 2" width="1000" height="750" loading="lazy">
+                    <div class="work-image"><img class="home-forum-photo" src="/cliform-chapter-2-group.webp" alt="Group photo at Climate Intelligence Forum Chapter 2" width="1000" height="750" loading="lazy"></div>
                     <div><h3>Climate Intelligence Forum</h3><p>I convene conversations across climate technology, engineering and investment.</p></div><span aria-hidden="true">→</span>
                 </a>
             </div>
         </section>
         <section class="home-band home-process" aria-labelledby="process-heading">
             <h2 id="process-heading">Working Together</h2>
-            <ol><li>Scope the Decision</li><li>Review the Evidence</li><li>Recommend Next Steps</li></ol>
             <a class="home-button" href="/contact">Discuss a Project</a>
+            <ol>
+                <li><details name="working-together" open>
+                    <summary>Scope the Decision</summary>
+                    <div><p>For a proposed factory upgrade, we’d agree what it needs to improve, how we’ll measure success and what would rule it out before spending time on a pilot.</p></div>
+                </details></li>
+                <li><details name="working-together">
+                    <summary>Review the Evidence</summary>
+                    <div><p>For an AI vendor proposal, I’d check its claims against the data your team actually has and identify what the pilot would still need to prove.</p></div>
+                </details></li>
+                <li><details name="working-together">
+                    <summary>Recommend Next Steps</summary>
+                    <div><p>I’d set out what to test first, who needs to be involved and what result would justify moving ahead.</p></div>
+                </details></li>
+            </ol>
         </section>
 <section class="home-section" id="publications" aria-labelledby="publications-heading">
             <h2 id="publications-heading" class="home-title">Selected Publications</h2>
