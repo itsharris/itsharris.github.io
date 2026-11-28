@@ -488,31 +488,67 @@
 }
 
 .home-page .home-nav {
+    --nav-mint: #edf9f2;
+    --nav-teal: #c0e8dc;
+    --nav-glint: #ffffffa6;
     width: min(1120px, calc(100% - 2rem));
     margin: .9rem auto 0;
     padding: .65rem 0;
     border: 1px solid var(--home-rule);
     border-radius: 1rem;
-    background: var(--home-tint);
-    background: color-mix(in srgb, var(--home-tint) 85%, transparent);
-    backdrop-filter: blur(12px);
-    box-shadow: 0 6px 24px #123c3214;
+    background: var(--home-texture),
+        radial-gradient(ellipse at 12% 0%, var(--nav-glint), transparent 60%),
+        linear-gradient(115deg, var(--nav-mint), var(--nav-teal));
+    box-shadow: inset 0 1px 0 var(--nav-glint), 0 8px 24px #123c3220;
 }
-.home-page .home-nav .nav-link {
-    padding: .4rem .55rem;
-    border-radius: .45rem;
-    border-bottom: 0;
+[data-theme="dark"] .home-page .home-nav {
+    --nav-mint: #142d26;
+    --nav-teal: #235348;
+    --nav-glint: #9be0c721;
+}
+.home-page .home-nav :is(.nav-link, .home-mobile-home) {
+    position: relative;
+    padding: .45rem .55rem;
     transform: none;
-    text-underline-offset: .25em;
 }
 .home-page .home-nav a[aria-current="page"] {
     color: var(--home-accent) !important;
-    background: var(--home-paper);
-    text-decoration: underline;
+    text-decoration: none;
 }
-.home-page .home-nav .nav-link:hover { text-decoration: underline; }
+.home-page .home-nav :is(.nav-link, .home-mobile-home)::after {
+    position: absolute;
+    right: .55rem;
+    bottom: .16rem;
+    left: .55rem;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    content: "";
+    transform: scaleX(0);
+    transition: transform .2s ease;
+}
+.home-page .home-nav :is(.nav-link, .home-mobile-home):is(:hover, :focus-visible, [aria-current="page"])::after {
+    transform: scaleX(1);
+}
+.home-page .home-nav #mobile-menu-btn {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--home-rule);
+    border-radius: .7rem;
+    background: var(--nav-glint);
+    font-size: 1.25rem;
+}
+@media (min-width: 768px) {
+    .home-page .home-nav #mobile-menu-btn { display: none; }
+}
+@media (max-width: 767px) {
+    .home-page .home-nav > .container > div:first-child { min-height: 2.75rem; }
+}
 @media (prefers-reduced-motion: reduce) {
-    .home-page .home-nav .nav-link { transition: none; }
+    .home-page .home-nav .nav-link,
+    .home-page .home-nav :is(.nav-link, .home-mobile-home)::after { transition: none; }
 }
 </style>
 </head>
